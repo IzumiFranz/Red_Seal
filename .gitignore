@@ -1,0 +1,12 @@
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pvlt
+*.pvlt.tmp
+*.key
+backups/
+build/
+dist/
+release/
+packaging/redseal.ico
